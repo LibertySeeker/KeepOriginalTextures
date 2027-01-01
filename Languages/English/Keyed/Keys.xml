@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<KOT_Vanilla>Vanilla</KOT_Vanilla>
+	<KOT_GameTexture>Game texture</KOT_GameTexture>
+	<KOT_GameTextureDesc>Choose a texture from the game or any active mod.</KOT_GameTextureDesc>
+	<KOT_PickTitle>Choose a texture for {0}</KOT_PickTitle>
+	<KOT_SearchHint>Search by name, mod or path</KOT_SearchHint>
+	<KOT_AllSources>From: everything</KOT_AllSources>
+	<KOT_ShowIcons>Show interface icons</KOT_ShowIcons>
+	<KOT_Count>{0} textures</KOT_Count>
+	<KOT_SelectHint>Click a texture to see it larger. Click it again to use it.</KOT_SelectHint>
+	<KOT_Use>Use this texture</KOT_Use>
+</LanguageData>
